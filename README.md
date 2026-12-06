@@ -18,7 +18,7 @@ Mendoza Coello: la Actividad realizada en clase tratando de conectar los archivo
 
 Pasos para poder ejecutar los archivos 
 1. tenemos que descargar node desde el navegador y ejecutarlo para que se descargue
-2. abrimos la terminal en la carpeta que esta el proyecto y abrimos la terminacl con ctrl+ñ
+2. abrimos la terminal en la carpeta que esta el proyecto y abrimos la terminal con ctrl+ñ
 3. en la terminal escribimo el siguiente comando npm init –y para que se abra el archivo .json 
 4. seguido ejecutamos el comando npm install express cabe recalcar que antes de ejecutar este comando tenemos que tener instalado el node por que si no, no deja aparte de que puede salir un error de desactivar una configuracion del windows si es asi hay que ejecutar el siguiente comando Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 5. una vez esto abrimos el local host con el siguiente comando  Node server.js
