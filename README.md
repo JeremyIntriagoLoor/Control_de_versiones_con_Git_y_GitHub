@@ -25,6 +25,11 @@ Mendoza Coello: la Actividad realizada en clase tratando de conectar los archivo
 
 Intriago Loor: Durante la actividad en clase conectamos HTML y JavaScript como interfaz frontend junto con un backend basado en Java y Node.js, permitiendo guardar y eliminar registros directamente desde la página sin tener que modificar el código y hicimos las comprobaciones de los 4 métodos con el Thunder Client.
 
+Calculadora
+Mendoza Coello: Creamos los archivos necesarios para poder desarrollar una pagina web que son el .html y el .js guiandonos con lo que dice la clase tenemos botones de opciones como op y de numeros como num= en el css usamos esos nombres para añadirles un color de fondo.
+En el archivo de java añadimos las funciones de lo que hace la calculadora como sacar el porcentaje y que salte error al tratar de hacer cosas que no se pueden, funciona bien y como se indico en la clase esta es una pagina web global, que es de rendimiento medio y costo bajo.
+
+
 Pasos para poder ejecutar los archivos 
 1. tenemos que descargar node desde el navegador y ejecutarlo para que se descargue para finalizar se recomienda reiniciar para evitar cualquier problema al momento de usar los comandos
 2. abrimos la terminal en la carpeta que esta el proyecto y abrimos la terminal con ctrl+ñ
